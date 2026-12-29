@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shipwrighttuck.github.io/tf2-config-hud-manager-autoexec-generator-cre/sitemap.xml
